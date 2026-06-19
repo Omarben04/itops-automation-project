@@ -1,0 +1,12 @@
+# Core
+requests>=2.31
+PyYAML>=6.0
+
+# Module 3 — Azure backup (live mode only)
+azure-storage-blob>=12.19
+
+# Module 4 — Active Directory (live mode only)
+ldap3>=2.9
+
+# Dev / tests
+pytest>=8.0

@@ -1,0 +1,5 @@
+# Behavioural config (non-secret). Secrets come from environment variables.
+dry_run: true
+jira_project_key: IT
+
+# Tunable triage thresholds could go here in future.

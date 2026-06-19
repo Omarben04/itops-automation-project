@@ -1,0 +1,24 @@
+[
+  {
+    "userPrincipalName": "bob@example.com",
+    "source": "Intune",
+    "id": "intune-dev-001",
+    "deviceName": "BOB-LAPTOP-01",
+    "os": "Windows 11 23H2",
+    "model": "Dell Latitude 7440",
+    "compliant": false,
+    "encrypted": true,
+    "lastSync": "2026-06-19T07:12:00Z"
+  },
+  {
+    "userPrincipalName": "carla@example.com",
+    "source": "Intune",
+    "id": "intune-dev-002",
+    "deviceName": "CARLA-SURFACE",
+    "os": "Windows 11 24H2",
+    "model": "Surface Laptop 5",
+    "compliant": true,
+    "encrypted": true,
+    "lastSync": "2026-06-19T08:40:00Z"
+  }
+]

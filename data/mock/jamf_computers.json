@@ -1,0 +1,13 @@
+[
+  {
+    "emailAddress": "alice@example.com",
+    "source": "Jamf",
+    "id": "jamf-comp-001",
+    "deviceName": "Alice-MacBookPro",
+    "os": "macOS 15.5",
+    "model": "MacBook Pro 14 M3",
+    "compliant": false,
+    "encrypted": false,
+    "lastSync": "2026-06-18T19:05:00Z"
+  }
+]

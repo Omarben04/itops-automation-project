@@ -1,0 +1,42 @@
+[
+  {
+    "key": "IT-101",
+    "fields": {
+      "summary": "Mon poste n'est plus conforme, FileVault demande à être activé",
+      "description": "Depuis la mise à jour macOS, Jamf indique que je ne suis pas compliant. Merci de m'aider.",
+      "status": "Open",
+      "labels": [],
+      "reporter": {"displayName": "Alice Martin", "emailAddress": "alice@example.com"}
+    }
+  },
+  {
+    "key": "IT-102",
+    "fields": {
+      "summary": "Cannot sign in, account locked out after MFA reset",
+      "description": "I reset my MFA yesterday and now I am locked out of all apps. Urgent please.",
+      "status": "Open",
+      "labels": [],
+      "reporter": {"displayName": "Bob Chen", "emailAddress": "bob@example.com"}
+    }
+  },
+  {
+    "key": "IT-103",
+    "fields": {
+      "summary": "Suspicious phishing email reported by Defender",
+      "description": "Microsoft Defender flagged a suspicious attachment. Possible malware.",
+      "status": "Open",
+      "labels": [],
+      "reporter": {"displayName": "Carla Diaz", "emailAddress": "carla@example.com"}
+    }
+  },
+  {
+    "key": "IT-104",
+    "fields": {
+      "summary": "Need Slack installed on my laptop",
+      "description": "Please deploy the Slack application to my Windows machine.",
+      "status": "Open",
+      "labels": [],
+      "reporter": {"displayName": "Bob Chen", "emailAddress": "bob@example.com"}
+    }
+  }
+]
